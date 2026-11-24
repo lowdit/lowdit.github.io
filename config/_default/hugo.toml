@@ -1,7 +1,7 @@
 baseURL = ""
 title = "Lowdit"
 defaultContentLanguage = "fr"
-theme = "minigo"
+theme = "github.com/lowdit/minigo"
 
 [params]
   description = "Des modules ouverts pour concevoir, documenter et partager des projets numériques utiles."
@@ -46,3 +46,7 @@ theme = "minigo"
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[module]
+  # Modules Lowdit (minigo, lowdit-kit…) résolus sur les dépôts locaux.
+  workspace = "../bin/hugo.work"
