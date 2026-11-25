@@ -26,7 +26,8 @@
     - "Projeter la prez comité"
     - "Montrer les profils CV sans ressaisie"
   modules: [Minigo, Repogo, Sligo, Resugo]
-  view: hub
+  siteProfile: hub
+  view: thinktank
   accent: "#14C6B1"
   tone: mint
   demo_url: https://lowdit.github.io/repogo/
