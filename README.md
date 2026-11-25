@@ -27,6 +27,8 @@ hugo server   # thème local : themes/minigo → ../minigo
 ./scripts/hugo-pages-build.sh "https://lowdit.github.io/"
 ```
 
+**Perf showcase :** après changement de logos, `./scripts/optimize-vitrine-logos.sh` puis mesure gate [`SOUMISSION-LOWWWCARBON.md`](../lowtech-dev-method/docs/SOUMISSION-LOWWWCARBON.md).
+
 CI : `.github/workflows/gh-pages.yml` — Hugo **0.167** extended. Activer **Settings → Pages → GitHub Actions** sur le dépôt `lowdit.github.io`.
 
 ## Contenu

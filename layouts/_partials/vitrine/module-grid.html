@@ -6,7 +6,7 @@
       {{- if and .demo_url (not $soon) -}}
       <a class="catalog-card__link" href="{{ .demo_url }}" target="_blank" rel="noopener noreferrer">
       {{- else -}}
-      <div class="catalog-card__link catalog-card__link--static" aria-disabled="true">
+      <div class="catalog-card__link catalog-card__link--static">
       {{- end -}}
         {{- if .logo -}}
         <div class="vitrine-module-card__logo-wrap">
@@ -19,7 +19,7 @@
           <p class="vitrine-module-card__type">{{ .type }}</p>
           <h2 class="catalog-card__title">{{ .name }}</h2>
           <p class="catalog-card__meta">{{ .description }}</p>
-          <p class="vitrine-module-card__cta">{{ .cta }}{{ if and .demo_url (not $soon) }} <span aria-hidden="true">↗</span>{{ end }}</p>
+          <p class="vitrine-module-card__cta">{{ .cta }}{{ if and .demo_url (not $soon) }} (nouvelle fenêtre) <span aria-hidden="true">↗</span>{{ end }}</p>
         </div>
       {{- if and .demo_url (not $soon) -}}
       </a>

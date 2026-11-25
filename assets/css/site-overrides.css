@@ -37,12 +37,17 @@
   padding: 0.65rem 1.1rem;
 }
 
-.minigo-btn--primary {
-  background: var(--lowdit-turquoise);
-  color: var(--lowdit-night);
-  border-color: transparent;
+.minigo-btn--primary,
+.lowdit-btn--primary {
+  background: var(--lowdit-color-action);
+  color: var(--lowdit-color-action-foreground);
+  border-color: var(--lowdit-color-action);
 }
 
-.minigo-btn--primary:hover {
-  background: color-mix(in srgb, var(--lowdit-turquoise) 88%, white);
+.minigo-btn--primary:hover,
+.lowdit-btn--primary:hover {
+  background: var(--lowdit-color-surface);
+  color: var(--lowdit-color-action);
+  border-color: var(--lowdit-color-action);
+  box-shadow: inset 0 0 0 1px var(--lowdit-color-action);
 }
