@@ -1,6 +1,6 @@
 /* Vitrine org — page d’accueil lowdit-site */
 
-.minigo--home .minigo-main > .vitrine-hero:first-child {
+.lowdit--home .lowdit-main > .vitrine-hero:first-child {
     margin-top: clamp(0.75rem, 2vw, 1.25rem);
   }
   .vitrine-hero {

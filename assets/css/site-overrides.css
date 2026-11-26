@@ -5,13 +5,13 @@
   --vitrine-font-title: var(--lowdit-font-reading, "Atkinson Hyperlegible", system-ui, sans-serif);
 }
 
-.minigo--view-catalog .minigo-main {
+.lowdit--model-catalog .lowdit-main {
   max-width: none;
   padding: 0;
   font-size: 1.0625rem;
 }
 
-.minigo--view-catalog .minigo-header {
+.lowdit--model-catalog .lowdit-header {
   position: sticky;
   top: 0;
   z-index: 10;
@@ -19,32 +19,30 @@
   backdrop-filter: blur(8px);
 }
 
-.minigo--view-catalog .minigo-header__inner {
+.lowdit--model-catalog .lowdit-header__inner {
   max-width: 90rem;
   margin-inline: auto;
 }
 
-.minigo--view-catalog .minigo-nav a {
+.lowdit--model-catalog .lowdit-nav a {
   font-size: 0.95rem;
 }
 
-.minigo--home.minigo--view-catalog .minigo-page-header {
+.lowdit--home.lowdit--model-catalog .lowdit-page-header {
   display: none;
 }
 
-.minigo-btn {
+.lowdit-btn {
   font-size: 0.95rem;
   padding: 0.65rem 1.1rem;
 }
 
-.minigo-btn--primary,
 .lowdit-btn--primary {
   background: var(--lowdit-color-action);
   color: var(--lowdit-color-action-foreground);
   border-color: var(--lowdit-color-action);
 }
 
-.minigo-btn--primary:hover,
 .lowdit-btn--primary:hover {
   background: var(--lowdit-color-surface);
   color: var(--lowdit-color-action);

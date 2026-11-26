@@ -1,12 +1,12 @@
 /* Essai motion header — filet sous la nav uniquement (pas de pastille).
    Désactiver : vitrineHeaderMotion = false dans hugo.toml */
 
-.minigo--home.vitrine-header-motion-on .minigo-header {
+.lowdit--home.vitrine-header-motion-on .lowdit-header {
   position: sticky;
   overflow: clip;
 }
 
-.minigo--home.vitrine-header-motion-on .minigo-header::after {
+.lowdit--home.vitrine-header-motion-on .lowdit-header::after {
   content: "";
   position: absolute;
   left: 0;
@@ -27,7 +27,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .minigo--home.vitrine-header-motion-on .minigo-header::after {
+  .lowdit--home.vitrine-header-motion-on .lowdit-header::after {
     animation: vitrine-header-flow 18s ease-in-out infinite;
   }
 }
@@ -43,7 +43,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .minigo--home.vitrine-header-motion-on .minigo-header::after {
+  .lowdit--home.vitrine-header-motion-on .lowdit-header::after {
     animation: none;
     background-position: 50% 50%;
   }
