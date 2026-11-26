@@ -9,13 +9,12 @@ universe:
   id: lowdit-site
   url: https://lowdit.fr
   métier: "Vitrine écosystème Lowdit — packs, moteurs, exemples"
-  siteProfile: hub
-  view: catalog
+  model: hub
+  sheet: catalog
   reason: >-
-    Profil hub (plusieurs parcours : packs, référent, moteurs) avec posture
-    catalogue sobre (index, listes, tuiles) — pas l'observatoire thinktank
-    (header nuit dense). Si view était omis, hub dériverait en thinktank
-    (resolve-view Minigo).
+    Modèle hub de minigo (plusieurs parcours : packs, référent, moteurs) avec
+    la feuille catalog, sobre (index, listes, tuiles) — pas la feuille
+    thinktank du hub (en-tête nuit dense).
   compositions:
     - landing   # accueil vitrine, partial home/vitrine.html
     - kiosk     # grille packs data/packs.yaml
@@ -24,11 +23,11 @@ universe:
   localSkin: layouts + assets vitrine (pas de views/*.css métier dédiée)
 ```
 
-**Lecture Hugo** (`config/_default/hugo.toml`) : `siteProfile = "hub"`, `view = "catalog"`, `listStyle = "timeline"`, accueil via layout site (`ds-home` / vitrine selon évolution).
+**Lecture Hugo** (`config/_default/hugo.toml`) : `model = "hub"`, `[params.lowdit.models.hub] sheet = "catalog"`, `listStyle = "timeline"`, accueil via le partial du site `home/vitrine.html`.
 
 ## `data/packs.yaml`
 
-Les champs `siteProfile` et `view` sur chaque pack sont des **recommandations pack**, pas la config du site courant. Ils doivent utiliser le vocabulaire fermé (voir `bin/lint-hugo-variations.py`).
+Le champ `model` de chaque pack est une **recommandation pack**, pas la config du site courant. Il nomme un modèle déclaré par un module (contrôle : `bin/lint-hugo-variations.py`).
 
 ## Références
 

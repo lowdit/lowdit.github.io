@@ -10,7 +10,7 @@
     - "Publier le CR sans refaire la mise en page à chaque fois"
     - "Imprimer ou partager un PDF cohérent avec le site"
   modules: [Minigo, Repogo]
-  view: thinktank
+  model: hub
   accent: "#2F6BFF"
   tone: blue
   demo_url: https://lowdit.github.io/repogo/
@@ -26,8 +26,7 @@
     - "Projeter la prez comité"
     - "Montrer les profils CV sans ressaisie"
   modules: [Minigo, Repogo, Sligo, Resugo]
-  siteProfile: hub
-  view: thinktank
+  model: hub
   accent: "#14C6B1"
   tone: mint
   demo_url: https://lowdit.github.io/repogo/
@@ -42,7 +41,7 @@
     - "Lire les consignes entre deux sessions"
     - "Rester dans la même charte Lowdit"
   modules: [Sligo, Minigo]
-  view: deck-studio
+  model: decks
   accent: "#5B3DF5"
   tone: violet
   demo_url: https://lowdit.github.io/sligo/
@@ -57,7 +56,7 @@
     - "Relier documents, contact et actualités"
     - "Héberger sur GitHub Pages ou Cloudflare"
   modules: [Minigo, Higo]
-  view: catalog
+  model: catalog
   accent: "#0B2545"
   tone: navy
   demo_url: https://lowdit.github.io/

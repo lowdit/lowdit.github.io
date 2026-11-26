@@ -10,10 +10,10 @@
 {{ with $snap.host.lighthouse }}{{ $hasLh = true }}{{ end }}
 
 <article class="lowdit-product status-observatory">
-  <header class="minigo-hero minigo-hero--signature">
-    <p class="minigo-hero__eyebrow">Observatoire · lignée Lowtus</p>
+  <header class="lowdit-hero lowdit-hero--signature">
+    <p class="lowdit-hero__eyebrow">Observatoire · lignée Lowtus</p>
     <h1>{{ .Title }}</h1>
-    {{ with .Description }}<p class="minigo-hero__lead">{{ . }}</p>{{ end }}
+    {{ with .Description }}<p class="lowdit-hero__lead">{{ . }}</p>{{ end }}
   </header>
 
   {{ with $snap.disclaimer }}
@@ -206,7 +206,7 @@
   </section>
   {{ end }}
 
-  <section class="status-observatory__prose minigo-body">
+  <section class="status-observatory__prose lowdit-body">
     {{ .Content }}
   </section>
 </article>

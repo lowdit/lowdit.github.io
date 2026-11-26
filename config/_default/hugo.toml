@@ -9,8 +9,7 @@ theme = "github.com/lowdit/minigo"
 [params.lowdit]
   logo = "logos/lowdit.png"
   faviconDir = "favicons/lowdit"
-  siteProfile = "hub"
-  view = "catalog"
+  model = "hub"
   homeEyebrow = "Écosystème d’outils ouverts"
   listStyle = "timeline"
   showSummary = true
@@ -18,6 +17,10 @@ theme = "github.com/lowdit/minigo"
   search = ""
   # Essai motion barre header (accueil) — false pour couper sans toucher au CSS
   vitrineHeaderMotion = true
+
+# Modèle hub de minigo (accueil thinktank), feuille catalog.
+[params.lowdit.models.hub]
+  sheet = "catalog"
 
 [[menus.main]]
   name = "Packs site"
