@@ -39,7 +39,7 @@ Pagefind : si `params.lowdit.search = "pagefind"`, le script parent `scripts/bui
 | Repogo | `repogo/docs/GITHUB-PAGES.md` | **live** `/repogo/` |
 | Resugo | `resugo/docs/GITHUB-PAGES.md` | **live** `/resugo/` |
 | Fromago | `fromago/docs/GITHUB-PAGES.md` | **live** `/fromago/fr/` |
-| Vitrine org | `lowdit.github.io` (copie de `lowdit-site/`) | publier branche `main` → root |
+| Vitrine org | `lowdit-site/` (clone local du dépôt `lowdit/lowdit.github.io`) | publier branche `main` → root |
 
 Synthèse vitrine : [`../../lowdit-site/docs/LOT-1-GITHUB-PAGES.md`](../../lowdit-site/docs/LOT-1-GITHUB-PAGES.md).
 
