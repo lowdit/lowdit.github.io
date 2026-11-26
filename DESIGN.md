@@ -33,5 +33,5 @@ Sources : [anti-slop](https://github.com/miqdadbadjuber/anti-slop) · [taste-ski
 
 - [Hallmark](https://github.com/Nutlope/hallmark) peut servir à étudier une référence, auditer la page actuelle ou explorer une autre structure visuelle. On garde Lowdit comme direction : la sortie Hallmark est un prototype à évaluer, pas un thème à importer ni une copie à publier. Ses gates automatiques ne remplacent pas une revue d’usage, de contenu ou d’accessibilité.
 - [Agent Skills](https://github.com/addyosmani/agent-skills) fournit des workflows pour l’interface, la performance et la vérification. Ils peuvent améliorer les prompts de travail ; ils ne définissent pas l’identité graphique de Lowdit.
-- [UX/UI Agent Skills (XIAS)](https://github.com/plugin87/ux-ui-agent-skills) — grilles WCAG, tokens, anti-slop pour **valider** une implémentation Minigo / vue CSS ; les spécificités éditoriales par vue sont dans `lowdit-brand/brand/VUES-PREMIUM.md`.
+- [UX/UI Agent Skills (XIAS)](https://github.com/plugin87/ux-ui-agent-skills) — grilles WCAG, tokens, anti-slop pour **valider** une implémentation Minigo / vue CSS ; les spécificités éditoriales par vue sont dans `lowdit-kit/docs/MODELES.md`.
 - Annuaire **skills + sites** par vue (publisher, thinktank, deck…) : `lowdit-brand/brand/REFERENCES-DESIGN-SKILLS-ET-SITES.md` · page `/guides/references-design-premium/`.

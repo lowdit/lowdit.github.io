@@ -32,5 +32,5 @@ Les champs `siteProfile` et `view` sur chaque pack sont des **recommandations pa
 
 ## Références
 
-- Guide rédacteur : `lowdit-brand/brand/GUIDE-VARIATIONS-STYLES-REDACTEUR.md`
+- Guide rédacteur : `lowdit-kit/docs/MODELES.md`
 - Revue config : `lowtech-dev-method/plans/done/REVUE-CONFIG-HUGO-VARIATIONS-2026-11-13.md`

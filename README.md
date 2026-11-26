@@ -49,7 +49,7 @@ La vitrine HTML statique v1 est archivée dans `legacy-v1-html/`.
 
 - [PLAN-SITES-MODULES.md](docs/PLAN-SITES-MODULES.md)
 - [LOT-1-GITHUB-PAGES.md](docs/LOT-1-GITHUB-PAGES.md)
-- [DESIGN.md](DESIGN.md) · [lowdit-brand/brand/VUES-PREMIUM.md](../lowdit-brand/brand/VUES-PREMIUM.md)
+- [DESIGN.md](DESIGN.md) · [lowdit-kit/docs/MODELES.md](../lowdit-kit/docs/MODELES.md)
 
 ## Publier sur `lowdit.github.io`
 
