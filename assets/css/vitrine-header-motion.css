@@ -16,9 +16,9 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    color-mix(in srgb, var(--lowdit-turquoise) 70%, transparent) 25%,
-    var(--lowdit-turquoise) 50%,
-    color-mix(in srgb, var(--lowdit-violet) 55%, var(--lowdit-turquoise)) 75%,
+    color-mix(in srgb, var(--lowdit-color-highlight) 70%, transparent) 25%,
+    var(--lowdit-color-highlight) 50%,
+    color-mix(in srgb, var(--lowdit-color-accent) 55%, var(--lowdit-color-highlight)) 75%,
     transparent 100%
   );
   background-size: 220% 100%;

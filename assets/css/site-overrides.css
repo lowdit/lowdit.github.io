@@ -15,7 +15,7 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: color-mix(in srgb, var(--lowdit-cream) 92%, white);
+  background: color-mix(in srgb, var(--lowdit-color-background) 92%, white);
   backdrop-filter: blur(8px);
 }
 
