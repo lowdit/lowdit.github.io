@@ -25,7 +25,7 @@
     <p class="vitrine-section-head__lede">Associations, petites équipes, équipes internes — même design system, sites statiques que vous possédez. Choisissez un métier, voyez la démo, suivez le guide d’installation.</p>
   </header>
   <div class="vitrine-recipe-grid">
-    {{- range site.Data.packs -}}
+    {{- range hugo.Data.packs -}}
     <article class="vitrine-recipe vitrine-recipe--{{ .tone }}">
       <p class="vitrine-recipe__tag">{{ .tag }}{{- if .pilot -}} · pilote{{- end -}}</p>
       <h3 class="vitrine-recipe__title">{{ .title }}</h3>
@@ -37,7 +37,7 @@
       </ul>
       <ul class="vitrine-recipe__modules" aria-label="Briques utilisées">
         {{- range .modules -}}
-          {{- $demo := index site.Data.demos . -}}
+          {{- $demo := index hugo.Data.demos . -}}
         <li>
           {{- if $demo -}}
           <a href="{{ $demo }}" target="_blank" rel="noopener noreferrer">{{ . }} (nouvelle fenêtre)</a>
@@ -67,14 +67,14 @@
     <p class="vitrine-section-head__lede">Partez d’un besoin concret. Voyez l’expérience, puis les briques qui la rendent possible.</p>
   </header>
   <div class="vitrine-recipe-grid">
-    {{- range site.Data.recipes -}}
+    {{- range hugo.Data.recipes -}}
     <article class="vitrine-recipe vitrine-recipe--{{ .tone }}">
       <p class="vitrine-recipe__tag">{{ .tag }}</p>
       <h3 class="vitrine-recipe__title">{{ .title }}</h3>
       <p class="vitrine-recipe__desc">{{ .description }}</p>
       <ul class="vitrine-recipe__modules" aria-label="Briques utilisées">
         {{- range .modules -}}
-          {{- $demo := index site.Data.demos . -}}
+          {{- $demo := index hugo.Data.demos . -}}
         <li>
           {{- if $demo -}}
           <a href="{{ $demo }}" target="_blank" rel="noopener noreferrer">{{ . }} (nouvelle fenêtre)</a>
@@ -98,7 +98,7 @@
     <h2 id="vitrine-moteurs-title">Présenter, publier, candidater</h2>
     <p class="vitrine-section-head__lede">Sligo, Repogo et Resugo — chaque carte ouvre une <strong>démonstration en ligne</strong>.</p>
   </header>
-  {{ partial "vitrine/module-grid.html" (dict "items" site.Data.modules.moteurs) }}
+  {{ partial "vitrine/module-grid.html" (dict "items" hugo.Data.modules.moteurs) }}
 </section>
 
 <section class="vitrine-modules vitrine-modules--split" id="referent" aria-labelledby="vitrine-terrain-title">
@@ -107,7 +107,7 @@
     <h2 id="vitrine-terrain-title">Inventaire, dossier mission, restitution honnête</h2>
     <p class="vitrine-section-head__lede">Ligne distincte des packs « Sites structure » : Observer pour le parc, Audit Kit pour les constats confirmés, Frago et Fromago pour restituer — sans promesse de conformité automatique.</p>
   </header>
-  {{ partial "vitrine/module-grid.html" (dict "items" site.Data.modules.terrain) }}
+  {{ partial "vitrine/module-grid.html" (dict "items" hugo.Data.modules.terrain) }}
 </section>
 
 <section class="vitrine-modules vitrine-modules--split" id="coques" aria-labelledby="vitrine-coques-title">
@@ -116,7 +116,7 @@
     <h2 id="vitrine-coques-title">Assembler le site autour du contenu</h2>
     <p class="vitrine-section-head__lede">Minigo catalogue les documents ; Higo porte un site éditorial. Les moteurs ci-dessus s’y branchent selon le besoin.</p>
   </header>
-  {{ partial "vitrine/module-grid.html" (dict "items" site.Data.modules.coques) }}
+  {{ partial "vitrine/module-grid.html" (dict "items" hugo.Data.modules.coques) }}
 </section>
 
 <section class="vitrine-manifesto" aria-labelledby="vitrine-manifesto-title">
