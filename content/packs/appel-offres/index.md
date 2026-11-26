@@ -13,7 +13,7 @@ Une coque Minigo relie mémoire technique, présentation comité et profils CV.
 
 ## Doc canonique
 
-`lowdit-brand/docs/packs/appel-offres.md` · composition : `lowdit-brand/docs/UNIVERS-COMPOSITION-SITES.md` (exemple B).
+`lowdit-brand/docs/packs/appel-offres.md` · composition : `lowdit-brand/docs/UNIVERS-COMPOSITION-SITES.md` (retiré le 2026-11-26) (exemple B).
 
 ## Limites
 
