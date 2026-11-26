@@ -3,7 +3,7 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $snap := site.Data.status.latest }}
+{{ $snap := hugo.Data.status.latest }}
 {{ $targets := $snap.targets | default slice }}
 {{ $hasLh := false }}
 {{ range $targets }}{{ with .lighthouse }}{{ $hasLh = true }}{{ end }}{{ end }}
