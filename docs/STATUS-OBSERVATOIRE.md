@@ -14,7 +14,7 @@ Page publique alimentée par `data/status/latest.yaml` (généré, versionné).
 
 Après chaque collecte (ou merge), `assemble.rb` **complète** automatiquement les scores manquants depuis `runs/*.json` quand c’est possible.
 
-Sources : [`lowtech-dev-method/tooling/universe-status/README.md`](../../lowtech-dev-method/tooling/universe-status/README.md).  
+Sources : `lowtech-dev-method/tooling/universe-status/README.md` (retiré le 2026-11-26).  
 Spec méthode : [`lowtech-dev-method/docs/SPEC-OUTIL-status-collect.md`](../../lowtech-dev-method/docs/SPEC-OUTIL-status-collect.md).
 
 ## Fichiers
