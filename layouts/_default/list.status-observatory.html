@@ -1,5 +1,8 @@
 {{ define "head" }}
 <link rel="stylesheet" href="{{ "assets/css/views/status-observatory.css" | relURL }}">
+{{- with resources.Get "css/views/status-tables.css" }}
+<link rel="stylesheet" href="{{ .RelPermalink }}">
+{{- end }}
 {{ end }}
 
 {{ define "main" }}
@@ -62,7 +65,7 @@
   <section aria-labelledby="status-verify-heading">
     <h2 id="status-verify-heading">Vérifications reproductibles</h2>
     <p class="status-observatory__section-lead">Commandes et contrôles documentés — signaux, pas certification.</p>
-    <div class="status-observatory__table-wrap">
+    <div class="status-observatory__table-wrap" role="region" aria-label="Vérifications reproductibles" tabindex="0">
       <table class="status-observatory__table status-observatory__table--verify">
         <thead>
           <tr>
@@ -122,7 +125,7 @@
   <section aria-labelledby="status-demos-heading">
     <h2 id="status-demos-heading">Scores Lighthouse · démos lot 1</h2>
     <p class="status-observatory__section-lead">Catégories 0–100 (mobile par défaut). Métriques labo en dessous du seuil.</p>
-    <div class="status-observatory__table-wrap">
+    <div class="status-observatory__table-wrap" role="region" aria-label="Scores Lighthouse des démos" tabindex="0">
       <table class="status-observatory__table status-observatory__table--scores">
         <caption class="visually-hidden">Modules Repogo, Sligo, Resugo, Fromago</caption>
         <thead>
@@ -171,7 +174,7 @@
     {{ if .error }}
     <p class="status-observatory__error">{{ .error }}</p>
     {{ else }}
-    <div class="status-observatory__table-wrap">
+    <div class="status-observatory__table-wrap" role="region" aria-label="Scores Lighthouse du site hôte" tabindex="0">
       <table class="status-observatory__table status-observatory__table--scores">
         <caption>Lighthouse sur <code>/status/</code> (build local servi)</caption>
         <thead>
