@@ -1,0 +1,17 @@
+/* /status/ et /packs/ — un tableau plus large que l'écran défile dans son
+   propre conteneur (role="region", étiquette, tabindex="0" : atteignable au
+   clavier), jamais la page. Aucune couleur en dur : rôles de la marque. */
+.status-observatory__table-wrap {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.status-observatory__table-wrap:focus-visible {
+  outline: 2px solid var(--lowdit-color-focus);
+  outline-offset: 2px;
+}
+
+.status-observatory__table-wrap > .status-observatory__table {
+  margin-bottom: var(--lowdit-space-4, 1rem);
+}

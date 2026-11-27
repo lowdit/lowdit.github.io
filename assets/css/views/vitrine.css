@@ -150,7 +150,7 @@
   .vitrine-recipe--mint { background: color-mix(in srgb, var(--lowdit-color-highlight) 35%, white); }
   .vitrine-recipe--coral { background: color-mix(in srgb, var(--lowdit-accent-frago) 28%, white); }
   .vitrine-recipe--violet { background: color-mix(in srgb, var(--lowdit-color-accent) 22%, white); }
-  .vitrine-recipe--amber { background: color-mix(in srgb, var(--lowdit-color-warning) 35%, white); }
+  .vitrine-recipe--amber { background: color-mix(in srgb, var(--lowdit-color-warning-line) 25%, white); }
   .vitrine-recipe--blue { background: color-mix(in srgb, var(--lowdit-accent-repogo) 18%, white); }
   .vitrine-recipe--navy { background: color-mix(in srgb, var(--lowdit-color-text) 12%, white); }
   .vitrine-recipe__jobs {

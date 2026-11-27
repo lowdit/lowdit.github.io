@@ -41,7 +41,7 @@ CI : `.github/workflows/gh-pages.yml` — Hugo **0.167** extended. Activer **Set
 | `layouts/` | Accueil vitrine (coque Minigo) |
 | `assets/css/site-overrides.css` | Extension marque |
 | `static/logos/` | Logos tuiles (Pages statiques) |
-| `assets/logos/` + `assets/favicons/lowdit/` | Header + favicons (Minigo `resources.Get`) — regénérer depuis Brand : `cp lowdit-brand/logos/lowdit/favicons/* assets/favicons/lowdit/` et `lowdit-mark.png` → `assets/logos/lowdit.png` |
+| `assets/favicons/lowdit/` | Favicons (Minigo `resources.Get`) — regénérer depuis Brand : `cp lowdit-brand/logos/lowdit/favicons/* assets/favicons/lowdit/`. Le logo d’en-tête (`logos/lowdit.png`) vient du kit : aucune copie ici. |
 
 La vitrine HTML statique v1 est archivée dans `legacy-v1-html/`.
 
