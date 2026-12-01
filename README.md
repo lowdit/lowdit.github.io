@@ -24,7 +24,7 @@ hugo server   # thème local : themes/minigo → ../minigo
 ## Build production (Pages org)
 
 ```bash
-./scripts/hugo-pages-build.sh "https://lowdit.github.io/"
+../lowdit-kit/scripts/ci/hugo-pages-build.sh "https://lowdit.github.io/"
 ```
 
 **Perf showcase :** après changement de logos, `./scripts/optimize-vitrine-logos.sh` puis mesure gate [`SOUMISSION-LOWWWCARBON.md`](../lowtech-dev-method/docs/SOUMISSION-LOWWWCARBON.md).
