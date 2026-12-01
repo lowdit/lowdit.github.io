@@ -6,7 +6,7 @@ Chaque dépôt thème (Minigo, Resugo, Repogo, Sligo, Fromago) embarque :
 
 - `.github/workflows/gh-pages.yml`
 - `.github/hugo-site-dir` — par défaut `exampleSite`
-- `scripts/hugo-pages-build.sh`
+- `lowdit-kit/scripts/ci/hugo-pages-build.sh` (workflow réutilisable du kit)
 
 ## Choisir la source Hugo
 
@@ -25,8 +25,7 @@ Chaque dépôt thème (Minigo, Resugo, Repogo, Sligo, Fromago) embarque :
 ## Lancer à la main
 
 ```bash
-chmod +x scripts/hugo-pages-build.sh
-./scripts/hugo-pages-build.sh "https://owner.github.io/repo/"
+../lowdit-kit/scripts/ci/hugo-pages-build.sh "https://owner.github.io/repo/"
 ```
 
 Pagefind : si `params.lowdit.search = "pagefind"`, le script parent `scripts/build-with-pagefind.sh` est utilisé quand il existe.
