@@ -44,4 +44,4 @@ Synthèse vitrine : [`../../lowdit-site/docs/LOT-1-GITHUB-PAGES.md`](../../lowdi
 
 Un dépôt = **un** site Pages (`/module/` ou custom domain unique). Pour un **sous-domaine autonome** depuis une **section** du même repo : second projet Netlify/Cloudflare, ou second dépôt Pages — [`lowtech-dev-method/docs/SITE-AUTONOME-SECOND-BUILD.md`](lowtech-dev-method/docs/SITE-AUTONOME-SECOND-BUILD.md).
 
-Workflows `gh-pages.yml` : Hugo **0.167.0** extended (lot 1, oct. 2026).
+Workflows `gh-pages.yml` : Hugo **0.170.1** extended (défaut du workflow réutilisable `hugo-pages.yml`).
