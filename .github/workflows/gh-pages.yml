@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   pages:
-    uses: lowdit/lowdit-kit/.github/workflows/hugo-pages.yml@main
+    uses: lowdit/lowdit-kit/.github/workflows/hugo-pages.yml@v0.2.0
