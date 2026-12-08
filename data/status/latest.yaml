@@ -12,10 +12,8 @@ host:
   label: lowdit-site (vitrine)
   checks:
   - path: "/"
-    url: http://127.0.0.1:9788/
     httpOk: true
   - path: "/status/"
-    url: http://127.0.0.1:9788/status/
     httpOk: true
   lighthouse:
     performance: 82

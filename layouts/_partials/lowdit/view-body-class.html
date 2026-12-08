@@ -1,7 +1,7 @@
 {{- $view := partial "lowdit/resolve-view.html" . -}}
 {{- $classes := slice -}}
 {{- if $view -}}{{- $classes = $classes | append (printf "lowdit--model-%s" $view) -}}{{- end -}}
-{{- if and .IsHome (site.Params.lowdit.vitrineHeaderMotion | default true) -}}
+{{- if and .IsHome (partial "lowdit/header-motion-enabled.html") -}}
   {{- $classes = $classes | append "vitrine-header-motion-on" -}}
 {{- end -}}
 {{- if gt (len $classes) 0 -}}{{ delimit $classes " " }}{{- end -}}

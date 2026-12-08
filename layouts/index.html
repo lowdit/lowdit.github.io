@@ -2,7 +2,7 @@
   {{- with resources.Get "css/views/vitrine.css" -}}
   <link rel="stylesheet" href="{{ .RelPermalink }}">
   {{- end -}}
-  {{- if site.Params.lowdit.vitrineHeaderMotion | default true -}}
+  {{- if partial "lowdit/header-motion-enabled.html" -}}
     {{- with resources.Get "css/vitrine-header-motion.css" -}}
   <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{- end -}}

@@ -1,6 +1,6 @@
 {{- $v := .value -}}
 {{- $suffix := .suffix | default "" -}}
-{{- if or (not $v) (eq $v "") -}}
+{{- if or (eq $v nil) (eq (printf "%v" $v) "") -}}
 <span class="status-score status-score--na" aria-hidden="true">—</span><span class="visually-hidden">non mesuré</span>
 {{- else if ge $v 90 -}}
 <span class="status-score status-score--high">{{ $v }}{{ $suffix }}</span>

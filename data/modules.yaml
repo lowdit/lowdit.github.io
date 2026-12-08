@@ -1,4 +1,4 @@
-# Liens carte = démonstration uniquement.
+# Liens carte = démonstration (demo_url) ; sans site publié, dépôt source (repo_url). Higo : pas de démo Pages (docs/PLAN-SITES-MODULES.md).
 # moteurs = formats de sortie · terrain = audit / retour terrain · coques = shells Hugo
 
 moteurs:
@@ -64,5 +64,5 @@ coques:
     description: Thème Hugo pour publier articles, ressources et projets au fil du temps.
     accent: "#14C6B1"
     monogram: h
-    demo_url: https://lowdit.github.io/higo/
-    cta: Voir la démonstration
+    repo_url: https://github.com/lowdit/higo
+    cta: Voir le dépôt

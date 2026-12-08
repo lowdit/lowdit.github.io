@@ -1,0 +1,3 @@
+{{- /* true si vitrineHeaderMotion est absent ou true ; false seulement si explicitement false. */ -}}
+{{- $m := site.Params.lowdit.vitrineHeaderMotion -}}
+{{- if or (eq $m nil) $m -}}true{{- end -}}
