@@ -7,6 +7,8 @@ theme = "github.com/lowdit/minigo"
   description = "Des modules ouverts pour concevoir, documenter et partager des projets numériques utiles."
 
 [params.lowdit]
+  # R2 (décision humaine 2026-12-08) : les feuilles du site passent au-dessus de la coque et des modules (couches CSS).
+  cascade = "couches"
   logo = "logos/lowdit.png"
   faviconDir = "favicons/lowdit"
   model = "hub"
