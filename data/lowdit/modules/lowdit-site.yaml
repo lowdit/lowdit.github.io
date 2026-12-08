@@ -1,0 +1,8 @@
+# Inscription de lowdit-site (docs/CSS.md, « Feuilles de page ») : les pages de
+# l'observatoire (/status/, /tags/, /categories/, /packs/ : `.lowdit-product`)
+# sont servies par `product-doc`, plus chargé par défaut depuis R2 (D21).
+# Déclarée sur toutes les pages : la feuille ne dit pas encore quelles pages
+# posent `.lowdit-product` (aucune condition ne les distingue aujourd'hui).
+nom: lowdit-site
+feuilles:
+  - { feuille: product-doc, couche: modeles }

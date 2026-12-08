@@ -22,6 +22,7 @@ Rôle : couche 6 : vitrine de l'organisation (non gelé).
 
 ## Écarts connus
 
+- 2026-12-08 (non commité) : `data/lowdit/modules/lowdit-site.yaml` déclare `product-doc` sur toute page (pages d'observatoire `.lowdit-product`), depuis R2 (D21). Banc kit avant/après : 0 écart.
 - Tranché le 2026-12-08 (humain) : `@main`. Le commit `97e44b2` (10:19) avait épinglé `@v0.2.0` ; le working tree le remet sur `@main` (D23), non commité.
 - Travail hors cap en cours ; à rattacher à une étape ou à parquer (AGENTS.md racine).
 - Le workflow appelait le kit en `@v0.2.0` ; corrigé en `@main` (D23), non commité.
