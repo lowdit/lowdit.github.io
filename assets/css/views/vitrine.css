@@ -157,7 +157,7 @@
     list-style: disc;
     margin: 0.75rem 0 0;
     padding-left: 1.15rem;
-    font-size: 0.9rem;
+    font-size: var(--lowdit-type-sm-2);
     line-height: 1.5;
   }
   .vitrine-recipe__jobs li { margin-block-start: 0.25rem; }
@@ -178,7 +178,7 @@
     margin: 0 0 0.65rem;
   }
   .vitrine-recipe__desc {
-    font-size: 0.95rem;
+    font-size: var(--lowdit-type-sm-3);
     line-height: 1.6;
     margin: 0;
     flex: 1;
@@ -213,7 +213,7 @@
   }
   .vitrine-recipe__link {
     margin: 0.85rem 0 0;
-    font-size: 0.95rem;
+    font-size: var(--lowdit-type-sm-3);
     font-weight: 700;
   }
   .vitrine-recipe__link a { color: inherit; }
@@ -280,7 +280,7 @@
     font-weight: 700;
   }
   .vitrine-module-card .catalog-card__meta {
-    font-size: 0.95rem;
+    font-size: var(--lowdit-type-sm-3);
     line-height: 1.55;
   }
   .vitrine-module-card__cta {
