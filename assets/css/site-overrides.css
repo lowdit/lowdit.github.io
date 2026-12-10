@@ -5,13 +5,13 @@
   --vitrine-font-title: var(--lowdit-font-reading, "Atkinson Hyperlegible", system-ui, sans-serif);
 }
 
-.lowdit--model-catalog .lowdit-main {
+.model-catalog .lowdit-main {
   max-width: none;
   padding: 0;
   font-size: 1.0625rem;
 }
 
-.lowdit--model-catalog .lowdit-header {
+.model-catalog .lowdit-header {
   position: sticky;
   top: 0;
   z-index: 10;
@@ -19,16 +19,16 @@
   backdrop-filter: blur(8px);
 }
 
-.lowdit--model-catalog .lowdit-header__inner {
+.model-catalog .lowdit-header__inner {
   max-width: 90rem;
   margin-inline: auto;
 }
 
-.lowdit--model-catalog .lowdit-nav a {
+.model-catalog .lowdit-nav a {
   font-size: var(--lowdit-type-sm-3);
 }
 
-.lowdit--home.lowdit--model-catalog .lowdit-page-header {
+.lowdit--home.model-catalog .lowdit-page-header {
   display: none;
 }
 

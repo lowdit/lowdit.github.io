@@ -1,6 +1,7 @@
 {{- $view := partial "lowdit/resolve-view.html" . -}}
 {{- $classes := slice -}}
-{{- if $view -}}{{- $classes = $classes | append (printf "lowdit--model-%s" $view) -}}{{- end -}}
+{{- /* `model-` : classe du modèle ; `lowdit--model-` : dépréciée, posée en double pendant la migration. */ -}}
+{{- if $view -}}{{- $classes = $classes | append (printf "model-%s" $view) (printf "lowdit--model-%s" $view) -}}{{- end -}}
 {{- if and .IsHome (partial "lowdit/header-motion-enabled.html") -}}
   {{- $classes = $classes | append "vitrine-header-motion-on" -}}
 {{- end -}}
